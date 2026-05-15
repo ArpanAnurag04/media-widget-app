@@ -1,0 +1,2 @@
+rootProject.name = "media-widget-app"
+include ':app'

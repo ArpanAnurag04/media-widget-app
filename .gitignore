@@ -1,0 +1,65 @@
+# Gradle
+.gradle/
+build/
+
+# Local configuration
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Generated APKs
+*.apk
+*.aab
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Kotlin
+.kotlin/
+
+# Android build outputs
+app/build/
+*/build/
+
+# Gradle wrapper binaries cache
+!gradle/wrapper/gradle-wrapper.jar
+
+# Android SDK (your manually added SDK folder)
+android-sdk/
+
+# ZIP archives
+*.zip
+
+# Signing keys
+*.jks
+*.keystore
+
+# Generated reports
+reports/
+problems-report.html
+
+# Navigation editor temp files
+.navigation/
+
+# Captures
+captures/
+
+# External native build
+.externalNativeBuild/
+.cxx/
+
+# Firebase / Google Services generated files
+google-services.json
